@@ -1,0 +1,9 @@
+{
+  "name": "menschenbild-quiz",
+  "version": "1.0.0",
+  "description": "Test zum Menschenbild um 1900 (Bahr, Freud, Nietzsche): Übungsmodus mit Durchmischen und anonymer Prüfungsmodus mit Lehrkraftansicht",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
